@@ -1,0 +1,18 @@
+{
+  "contract": "report-manifest",
+  "code": "000651.SZ",
+  "name": "格力电器",
+  "as_of": "2026-11-29",
+  "path": "reports/000651.SZ/2026-11-29",
+  "files": [
+    "company-analysis.md",
+    "meta.json",
+    "assets/cash-quality.png",
+    "assets/expense-mix.png",
+    "assets/margin-trend.png",
+    "assets/turnover-days.png"
+  ],
+  "gates": {
+    "G5": "pass"
+  }
+}
