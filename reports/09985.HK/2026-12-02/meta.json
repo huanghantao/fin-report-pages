@@ -1,0 +1,60 @@
+{
+  "code": "09985.HK",
+  "name": "卫龙美味",
+  "as_of": "2026-12-02",
+  "period": "FY2025",
+  "documents": [
+    {
+      "file": "company-analysis.md",
+      "sections": [
+        "一页纸",
+        "生意：钱是怎么赚的",
+        "五年账",
+        "利润表：从毛利到归母",
+        "资产负债表：钱在哪、欠谁",
+        "现金流量表：利润变成了什么",
+        "附注深挖",
+        "谁在分钱",
+        "红旗与跟踪清单"
+      ]
+    }
+  ],
+  "charts": [
+    {
+      "path": "assets/margin-trend.png",
+      "title": "三率趋势：盈利能力在变好还是变差"
+    },
+    {
+      "path": "assets/cash-quality.png",
+      "title": "净现比：利润有没有变成钱"
+    },
+    {
+      "path": "assets/expense-mix.png",
+      "title": "三项费用：钱花在渠道、管理还是研发"
+    },
+    {
+      "path": "assets/turnover-days.png",
+      "title": "周转天数：公司的钱被谁占着"
+    }
+  ],
+  "reading": {
+    "chunks": 26,
+    "chunks_read": 26,
+    "pages": 214,
+    "pages_read": 212,
+    "claims": 418,
+    "judgements": 184,
+    "questions": 107
+  },
+  "notes": {
+    "topics": 40,
+    "selected": 13
+  },
+  "evidence_count": 295,
+  "gap_count": 124,
+  "red_flags": {
+    "triggered": 4,
+    "insufficient": 4,
+    "total": 34
+  }
+}

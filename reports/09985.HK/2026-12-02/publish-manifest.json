@@ -1,0 +1,18 @@
+{
+  "contract": "report-manifest",
+  "code": "09985.HK",
+  "name": "卫龙美味",
+  "as_of": "2026-12-02",
+  "path": "reports/09985.HK/2026-12-02",
+  "files": [
+    "company-analysis.md",
+    "meta.json",
+    "assets/cash-quality.png",
+    "assets/expense-mix.png",
+    "assets/margin-trend.png",
+    "assets/turnover-days.png"
+  ],
+  "gates": {
+    "G5": "pass"
+  }
+}
